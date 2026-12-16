@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | User Management</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/axios@1.22.0/dist/axios.min.js"></script>
+    <script defer src="js/api.js"></script>
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/profile.js"></script>
+</head>
+
+<body>
+    <main class="container">
+
+        <header class="header">
+            <h1>User Management</h1>
+            <p>HTTP Requests & DOM</p>
+        </header>
+
+        <section class="card">
+
+            <h2>My Profile</h2>
+
+            <p class="subtitle" id="welcome-message">
+                Loading your profile...
+            </p>
+
+            <div id="message" class="message" role="alert"></div>
+
+            <div id="profile-grid" class="profile-grid"></div>
+
+            <div class="actions">
+
+                <button
+                    type="button"
+                    id="change-password-button"
+                    class="button-secondary"
+                    disabled
+                >
+                    Change password
+                </button>
+
+                <button
+                    type="button"
+                    id="logout-button"
+                    class="button-danger"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            Full Stack Developer · Module 2
+        </footer>
+
+    </main>
+</body>
+</html>
